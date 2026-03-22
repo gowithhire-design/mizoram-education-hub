@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mizoram Education Hub</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+    }
+    header {
+      background: #ffffff;
+      border-bottom: 1px solid #e2e8f0;
+      padding: 18px 24px;
+      position: sticky;
+      top: 0;
+    }
+    .nav {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .brand img {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      object-fit: cover;
+      background: white;
+    }
+    .brand h2 {
+      margin: 0;
+      font-size: 22px;
+    }
+    .brand p {
+      margin: 3px 0 0;
+      color: #64748b;
+      font-size: 14px;
+    }
+    .hero {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 70px 24px;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .tag {
+      display: inline-block;
+      background: white;
+      border: 1px solid #e2e8f0;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: 52px;
+      line-height: 1.1;
+      margin: 0 0 18px;
+    }
+    .hero p {
+      font-size: 18px;
+      color: #475569;
+      line-height: 1.7;
+      margin-bottom: 24px;
+    }
+    .buttons a {
+      display: inline-block;
+      text-decoration: none;
+      padding: 14px 22px;
+      border-radius: 12px;
+      margin-right: 12px;
+      margin-bottom: 10px;
+      font-weight: bold;
+    }
+    .primary {
+      background: #0f172a;
+      color: white;
+    }
+    .secondary {
+      border: 1px solid #cbd5e1;
+      color: #0f172a;
+      background: white;
+    }
+    .card {
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 20px;
+    }
+    .stat-box {
+      background: #f8fafc;
+      border-radius: 18px;
+      padding: 18px;
+      text-align: center;
+    }
+    .section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 20px 24px 70px;
+    }
+    .section h3 {
+      font-size: 34px;
+      margin-bottom: 16px;
+    }
+    .muted {
+      color: #64748b;
+      line-height: 1.7;
+    }
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 24px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-top: 24px;
+    }
+    .feature, .course, .exam {
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 22px;
+      padding: 24px;
+    }
+    .course h4, .feature h4, .exam h4 {
+      margin-top: 0;
+      margin-bottom: 10px;
+      font-size: 22px;
+    }
+    .price {
+      font-size: 30px;
+      font-weight: bold;
+      margin: 14px 0;
+    }
+    ul {
+      padding-left: 18px;
+      color: #475569;
+      line-height: 1.8;
+    }
+    .contact {
+      background: #0f172a;
+      color: white;
+      padding: 70px 24px;
+      margin-top: 40px;
+    }
+    .contact-wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      align-items: start;
+    }
+    .contact-box {
+      background: white;
+      color: #0f172a;
+      border-radius: 24px;
+      padding: 28px;
+    }
+    .contact-box p {
+      line-height: 1.8;
+      color: #475569;
+    }
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: #64748b;
+      background: white;
+      border-top: 1px solid #e2e8f0;
+    }
+    @media (max-width: 900px) {
+      .hero, .contact-wrap, .grid-4, .grid-3, .stats {
+        grid-template-columns: 1fr;
+      }
+      h1 {
+        font-size: 38px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav">
+      <div class="brand">
+        <img src="logo.jfif" alt="Mizoram Education Hub Logo">
+        <div>
+          <h2>Mizoram Education Hub</h2>
+          <p>Learning with Dharampal Yadav</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div>
+      <div class="tag">Trusted coaching for government exam aspirants</div>
+      <h1>Your Trusted Coaching Platform for SSC, CGL, Railways & State Exams</h1>
+      <p>
+        Mizoram Education Hub by Dharampal Yadav offers expert Math and Reasoning classes,
+        study materials, live and recorded lectures, and student-friendly guidance for competitive exam preparation.
+      </p>
+      <div class="buttons">
+        <a class="primary" href="tel:8131959163">Call Now</a>
+        <a class="secondary" href="https://wa.me/918131959163" target="_blank">WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-top:0;">Student Dashboard Preview</h3>
+      <p class="muted">A clean and simple learning experience for students after enrollment.</p>
+      <div class="stats">
+        <div class="stat-box">
+          <strong>08</strong>
+          <div>Purchased</div>
+        </div>
+        <div class="stat-box">
+          <strong>124</strong>
+          <div>Videos</div>
+        </div>
+        <div class="stat-box">
+          <strong>36</strong>
+          <div>Downloads</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3>Exam Categories</h3>
+    <p class="muted">Focused preparation for top government exams in Mizoram.</p>
+    <div class="grid-4">
+      <div class="exam"><h4>SSC</h4><p class="muted">Preparation support for SSC aspirants.</p></div>
+      <div class="exam"><h4>CGL</h4><p class="muted">Structured learning for CGL preparation.</p></div>
+      <div class="exam"><h4>Railways</h4><p class="muted">Math and reasoning coaching for railway exams.</p></div>
+      <div class="exam"><h4>State Exams</h4><p class="muted">Guidance for various state-level exams.</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3>Core Features</h3>
+    <p class="muted">Everything needed for a modern education platform.</p>
+    <div class="grid-3">
+      <div class="feature">
+        <h4>Live & Recorded Classes</h4>
+        <p class="muted">Students can attend live sessions and watch recorded lectures anytime.</p>
+      </div>
+      <div class="feature">
+        <h4>Study Materials & PDFs</h4>
+        <p class="muted">Notes, practice sheets, assignments, and downloadable content in one place.</p>
+      </div>
+      <div class="feature">
+        <h4>Secure Payments</h4>
+        <p class="muted">Ready for UPI, debit card, credit card, and net banking integration.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3>Popular Courses</h3>
+    <p class="muted">A professional course display for your education business.</p>
+    <div class="grid-3">
+      <div class="course">
+        <h4>SSC & CGL Math Batch</h4>
+        <div class="price">₹1,999</div>
+        <ul>
+          <li>Live + recorded classes</li>
+          <li>PDF notes included</li>
+          <li>Government exam practice sets</li>
+        </ul>
+      </div>
+      <div class="course">
+        <h4>Reasoning Master Course</h4>
+        <div class="price">₹3,499</div>
+        <ul>
+          <li>Reasoning shortcuts and concepts</li>
+          <li>Mock tests and revision support</li>
+          <li>SSC, CGL and exam updates</li>
+        </ul>
+      </div>
+      <div class="course">
+        <h4>Railway & State Exam Pack</h4>
+        <div class="price">₹999</div>
+        <ul>
+          <li>Downloadable notes</li>
+          <li>Railway and state exam content</li>
+          <li>Useful for revision and self-study</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <div class="contact-wrap">
+      <div>
+        <h3 style="font-size:40px; margin-top:0;">Get in Touch</h3>
+        <p style="color:#cbd5e1; line-height:1.8;">
+          Mizoram Education Hub is built to help students prepare with confidence for SSC, CGL, Railways, and state exams.
+        </p>
+      </div>
+      <div class="contact-box">
+        <h3 style="margin-top:0;">Contact Details</h3>
+        <p><strong>Teacher:</strong> Dharampal Yadav</p>
+        <p><strong>Phone / WhatsApp:</strong> 8131959163</p>
+        <p><strong>Email:</strong> 8131959163@unknown.email</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Mizoram Education Hub. All rights reserved.
+  </footer>
+
+</body>
+</html>
